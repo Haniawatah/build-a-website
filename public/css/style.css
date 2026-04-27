@@ -1,0 +1,680 @@
+html {
+    margin: 0;
+    background-color: #333; /* Bakgrundsfärg för hela sidan */
+}
+
+body {
+    margin: 0;
+    font-family: "Fira Sans", "Source Sans Pro", Helvetica, Arial, sans-serif; /* Typsnitt för sidan */
+}
+
+nav {
+    background-color: #252724; /* Bakgrundsfärg för navigationsfältet */
+    border-bottom: 4px solid #242627; /* Underlinje i navigationsfältet */
+    color: #EEEEEE; /* Textfärg */
+    overflow: auto; /* Hanterar flytande element i navigeringen */
+}
+
+nav a {
+    color: #EEEEEE; /* Färg på länkar i navigeringen */
+    text-decoration: none; /* Tar bort understrykning från länkar */
+}
+
+nav a:hover {
+    color: #4F5B93; /* Färgändring på länkar vid hover */
+    text-decoration: underline; /* Understrykning på länkar vid hover */
+}
+
+header {
+    background-color: rgb(255, 255, 255); /* Bakgrundsfärg för header */
+    border-bottom: 2px solid rgb(5, 5, 5); /* Underlinje för header */
+    color: #222020; /* Textfärg för header */
+    overflow: auto; /* Hanterar flytande element i header */
+}
+
+main {
+    margin: 0 auto;
+    max-width: 800px; /* Maximal bredd på innehåll */
+    padding: 0.5em; /* Inre marginal */
+    background-color: #ffffff; /* Bakgrundsfärg för main-innehåll */
+    color: #000000; /* Textfärg för main-innehåll */
+}
+
+footer {
+    color: #000000; /* Textfärg för footer */
+}
+
+footer a:link {
+    color: #ffffff; /* Färg på länkar i footer */
+}
+
+footer a:visited {
+    color: #c4c091; /* Färg på besökta länkar i footer */
+}
+
+footer a:hover {
+    color: rgb(0, 0, 0); /* Färg på länkar vid hover i footer */
+}
+
+.content-center {
+    display: flex;
+    flex-direction: column; /* Gör innehållet vertikalt centrerat */
+    justify-content: center; /* Vertikal centrering */
+    align-items: center; /* Horisontell centrering */
+    text-align: center; /* Centrera texten */
+    min-height: 100vh; /* Innehållet fyller hela skärmen höjdmässigt */
+    padding: 20px; /* Inre marginal runt innehållet */
+}
+
+.content-center img {
+    max-width: 100%; /* Gör bilden responsiv */
+    height: auto; /* Bibehåller bildens proportioner */
+}
+
+.center-text {
+    text-align: center; /* Centrera texten */
+    margin: 0 auto;
+    display: block;
+}
+
+nav ul {
+    list-style-type: none; /* Ta bort punkter från listan */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Gör listobjekt horisontella */
+    justify-content: space-between; /* Lika mycket utrymme mellan listobjekt */
+    align-items: center; /* Vertikal centrering av listobjekt */
+}
+
+nav ul li {
+    margin: 0 5px; /* Avstånd mellan listobjekt */
+}
+
+nav ul li a {
+    text-decoration: none; /* Ingen understrykning på länkar */
+    padding: 0px 50px; /* Inre marginal runt länkar */
+    background-color: #262828; /* Bakgrundsfärg för länkar */
+    color: white; /* Textfärg för länkar */
+    border-radius: 5px; /* Rundade hörn på länkar */
+}
+
+nav ul li a:hover {
+    background-color: #ffffff; /* Färgändring på länkar vid hover */
+}
+
+.image-style {
+    margin-bottom: 20px; /* Utrymme under bilden */
+}
+
+.link-style {
+    margin-top: 20px; /* Utrymme ovanför länken */
+}
+
+.content-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Fyll hela höjden på sidan */
+}
+
+.content-center ul {
+    list-style: none; /* Ta bort punkter från listan */
+    padding: 0;
+}
+
+.content-center ul li {
+    margin: 10px 0; /* Utrymme mellan listobjekt */
+}
+
+.content-center ul li a {
+    text-decoration: none;
+    font-size: 18px; /* Storlek på länkar */
+    color: #354a60; /* Länkfärg */
+    padding: 10px 15px; /* Inre marginal runt länkar */
+    border: 1px solid #233b54; /* Länkar med kantlinje */
+    border-radius: 5px; /* Rundade hörn på länkar */
+    transition: background-color 0.3s ease; /* Jämn övergångseffekt vid hover */
+}
+
+.content-center ul li a:hover {
+    background-color: #335273; /* Bakgrundsfärg vid hover */
+    color: white; /* Textfärg vid hover */
+}
+
+.today-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Sidans innehåll fyller hela höjden */
+    background: linear-gradient(135deg, rgb(206, 143, 234), #00ffcc);
+    text-align: center; /* Centrera texten */
+    padding: 20px; /* Inre marginal */
+}
+
+.today-page h1 {
+    font-size: 3em; /* Storlek på rubrik */
+    color: #2c3c4d; /* Blå färg på rubrik */
+    margin-bottom: 20px; /* Avstånd under rubriken */
+    animation: bounce 2s infinite; /* Bounce animation */
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.today-page p {
+    font-size: 1.5em; /* Storlek på paragrafer */
+    color: #333; /* Textfärg */
+    margin-bottom: 10px; /* Avstånd under varje paragraf */
+}
+
+.today-page .highlighted-day {
+    font-size: 2.5em; /* Stor text för veckodag */
+    color: #283b46; /* Röd färg på veckodag */
+    font-weight: bold; /* Fet text för veckodag */
+}
+
+.today-page p:last-of-type {
+    font-size: 1.8em; /* Storlek på sista paragrafen */
+    color: #555; /* Mörkgrå textfärg */
+    margin-top: 20px; /* Avstånd ovanför sista paragrafen */
+}
+
+/* Centrera innehållet vertikalt och horisontellt */
+.center-content {
+    display: flex;
+    flex-direction: column; /* Stapla element vertikalt */
+    justify-content: center; /* Centrera vertikalt */
+    align-items: center; /* Centrera horisontellt */
+    min-height: 100vh; /* Full höjd av webbläsarens vy */
+    text-align: center; /* Centrera texten */
+    padding: 20px; /* Padding runt innehållet */
+}
+
+.center-content h1 {
+    font-size: 2.5em; /* Större rubrikstorlek */
+    margin-bottom: 20px; /* Utrymme under rubriken */
+    color: #314861; /* Blå färg på rubriken */
+}
+
+.center-content p {
+    font-size: 1.2em; /* Större textstorlek för läsbarhet */
+    max-width: 800px; /* Begränsa bredden för bättre läsbarhet */
+    line-height: 1.6; /* Förbättra radavstånd */
+    margin-bottom: 20px; /* Utrymme under paragrafen */
+    color: #333; /* Mörkare textfärg */
+}
+
+.center-content img {
+    max-width: 100%; /* Gör bilden responsiv */
+    height: auto; /* Behåll bildens proportioner */
+    margin-bottom: 20px; /* Utrymme under bilden */
+}
+
+.github-link {
+    font-size: 1.2em; /* Större textstorlek för länken */
+    color: #30445a; /* Färg på länken */
+    text-decoration: none; /* Ta bort understrykning */
+    border: 1px solid #30445a; /* Lägg till en kantlinje runt länken */
+    padding: 10px 20px; /* Inre marginal runt länken */
+    border-radius: 5px; /* Rundade hörn på länken */
+    transition: background-color 0.3s ease; /* Smidig övergång vid hover */
+}
+/* Ändrar bakgrundsfärg och textfärg vid hover på länken med klassen github-link */
+.github-link:hover {
+    background-color: #33485e; /* Ändra bakgrundsfärg vid hover */
+    color: white; /* Ändra textfärg vid hover */
+}
+
+/* Flexbox-layout för byline-sektionen, centrerar innehållet vertikalt */
+.byline {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* Ställer in storleken på bilden i byline och skapar ett mellanrum till texten */
+.byline img {
+    width: 60px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+/* Ställer in textstorlek och färg för texten i byline */
+.byline p {
+    font-size: 14px;
+    color: #000000;
+}
+
+/* Stil för footern, med en gradientbakgrund, färg och skugga */
+.footer {
+    background: linear-gradient(to bottom, #2d2d2d, #353535);
+    color: #e0e0e0;
+    padding: 20px 2em;
+    box-shadow: 0px -2px 10px rgba(255, 255, 255, 0.5); /* Skugga för footern */
+}
+
+/* Färg och övergång för länkar i footern */
+.footer a {
+    color: #00ffcc;
+    transition: color 0.3s ease; /* Mjuk övergång på färgändring */
+}
+
+/* Ändrar färg och understrykning vid hover på länkar i footern */
+.footer a:hover {
+    color: #00ffcc;
+    text-decoration: underline; /* Understryk länk vid hover */
+}
+
+/* Gemensamma stilar för p- och h4-element inuti box */
+.box p, .box h4 {
+    border-bottom: 2px solid #d7d494; /* Tillägg av en bottengräns */
+    margin-bottom: 15px;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Stil för texten i den sista delen, centrerad med liten text */
+.final {
+    text-align: center;
+    font-size: 0.9em;
+    color: #999; /* Grå färg för texten */
+}
+
+/* Flexbox-layout för raderna i footern, jämnt fördelade kolumner */
+.footer .row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+/* Ställer in bredden på en 3-kolumns layout i footern */
+.footer .row > .col3 {
+    width: calc(33.33% - 20px); /* Varje kolumn tar upp 1/3 av raden */
+}
+
+/* Full bredd och centrerad text för kolumnen med class col1 */
+.footer .row > .col1 {
+    width: 100%;
+    text-align: center;
+}
+
+/* Flexbox för main-innehållet med maxbredd och centrering */
+main {
+    display: flex;
+    max-width: 1300px;
+    margin: 0 auto;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Tillåter innehållet att brytas på mindre skärmar */
+}
+
+/* Stil för aside till vänster med flex-bas, padding och bakgrundsfärg */
+.aside-left {
+    flex-basis: 20%;
+    padding: 10px;
+    background-color: #c2c2c2;
+    margin-right: 20px;
+    align-self: flex-start; /* Justerar asiden till toppen av layouten */
+}
+
+/* Stil för aside till höger med samma stil som till vänster */
+.aside-right {
+    flex-basis: 20%;
+    padding: 10px;
+    background-color: #c2c2c2;
+    margin-left: 20px;
+    align-self: flex-start;
+}
+
+/* Allmänna stilar för body-elementet */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333; /* Mörk textfärg */
+}
+
+/* Grid-layout för två kolumner, aside till höger */
+.two-column-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /* Main tar upp 3/4 och aside 1/4 */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Grid-layout för två kolumner, aside till vänster */
+.two-column-layout-left {
+    display: grid;
+    grid-template-columns: 1fr 3fr; /* Aside tar upp 1/4 och main 3/4 */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Stil för huvudinnehållet med padding, bakgrundsfärg och skugga */
+.content-center {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Lätt skugga runt innehållet */
+}
+
+/* Stil för sidoinformation (aside till höger) */
+.aside-right {
+    background-color: #fafafa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Stil för sidoinformation (aside till vänster) */
+.aside-left {
+    background-color: #fafafa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Stilar för länkar */
+a.github-link {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #0056b3;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Ändrar bakgrundsfärg vid hover */
+a.github-link:hover {
+    background-color: #0056b3;
+}
+
+/* Stil för listor */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Marginal för listobjekt */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Stilar för länkar i listan */
+ul li a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+/* Ändrar färg på länkar vid hover */
+ul li a:hover {
+    color: #0056b3;
+}
+
+/* Responsiv design för små skärmar mobil :) */
+@media (max-width: 768px) {
+    .two-column-layout,
+    .two-column-layout-left {
+        grid-template-columns: 1fr; /* Staplar kolumnerna på små skärmar */
+    }
+}
+.article2 {
+    background-color: #aaa5a85c;
+    padding: 20px;
+    margin: 10px auto;
+    width: 60vw;
+    height: auto;
+    max-height: 80vh;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0, 255, 127, 0.8);
+    font-family: 'Courier New', monospace;
+    color: #a2a2a5;
+    text-align: left;
+    transform: rotate(5deg);
+    border: 5px dashed #000;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: rotate(5deg) translateY(0); }
+    50% { transform: rotate(5deg) translateY(-20px); }
+}
+
+h1, p {
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+}
+
+p {
+    line-height: 1.8rem;
+}
+
+.article {
+    background-color: #fff; /* Bakgrundsfärg */
+    padding: 20px; /* Inre avstånd runt innehållet */
+    margin: 20px auto; /* Yttre avstånd från andra element */
+    max-width: 800px; /* Maximal bredd för artikeln */
+    border-radius: 5px; /* Rundade hörn */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Skugga runt artikeln */
+    font-family: "Times New Roman", Times, serif; /* Teckensnitt */
+    color: #333; /* Textfärg */
+    line-height: 1.5; /* Radavstånd för bättre läsbarhet */
+}
+
+.article h1 {
+    font-size: 1rem; /* Mindre teckenstorlek för rubrik */
+    margin-bottom: 15px; /* Avstånd under rubrik */
+    color: #333; /* Rubrikens färg */
+    font-weight: bold; /* Fetstil för rubrik */
+    text-align: left; /* Vänsterjusterad text */
+}
+
+.article p {
+    font-size: 0.8rem; /* Mindre teckenstorlek för stycken */
+    margin-bottom: 10px; /* Avstånd under varje stycke */
+    color: #444; /* Styckenas färg */
+    text-align: left; /* Vänsterjusterad text */
+}
+
+.article p:last-child {
+    margin-bottom: 0; /* Ingen marginal på sista stycket */
+}
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    table-layout: fixed; /* Ensure equal width columns */
+}
+
+.calendar-table th, .calendar-table td {
+    border: 1px solid #ddd;
+    padding: 10px; /* Reduced padding for better alignment */
+    text-align: center;
+    vertical-align: top; /* Ensure content is aligned at the top */
+    font-size: 14px; /* Reduced font size for better fit */
+}
+
+.calendar-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.calendar-table td.sunday {
+    background-color: #ffebeb;
+}
+
+.calendar-table td.holiday {
+    background-color: #ffffe0;
+    color: red;
+}
+
+.holiday-text {
+    display: block;
+    font-size: 12px;
+    color: red;
+}
+
+.nav {
+    margin-top: 20px;
+}
+
+.nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: blue;
+}
+
+.month-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.weeknum {
+    background-color: #e0e0e0;
+    font-weight: bold;
+}
+.nav-button {
+    background-color: #758d90;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.nav-button:hover {
+    background-color: #96a597;
+}
+
+/* Container for the game */
+.container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Header */
+h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Paragraph */
+p {
+    font-size: 1.2em;
+    color: #7f8c8d;
+}
+
+/* Form styling */
+form {
+    margin-top: 20px;
+}
+
+label {
+    font-size: 1em;
+    color: #34495e;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+    box-shadow: 0 0 5px rgba(41, 128, 185, 0.5);
+    border-color: #2980b9;
+    outline: none;
+}
+
+/* Button styling */
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Responsive styling */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+}
+.success {
+    background-color: green;
+    color: #fff;
+}
+
+.success::before {
+    content: "✓ ";
+    font-size: 4rem;
+}
+
+.warning {
+    background-color: yellow;
+    color: #333;
+}
+
+.warning::before {
+    content: "⚠ ";
+    font-size: 4rem;
+}
+
+.success,
+.warning {
+    padding: 1em;
+}
